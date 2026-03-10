@@ -46,7 +46,7 @@ ARU-Net/
 ## Install
 
 ```bash
-cd ARU-Net
+cd Wind-Farm-ARU-Net
 pip install -r requirements.txt
 ```
 
